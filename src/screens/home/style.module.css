@@ -1,0 +1,13 @@
+.card {
+  padding: 1.5rem;
+  position: relative;
+  border-radius: 10px;
+  transition-duration: 0.25s;
+}
+
+.card:hover {
+  cursor: pointer;
+  border: 1px solid black;
+  box-shadow: -8px 8px 0px gray;
+  transform: translateX(4px) translateY(-4px);
+}
